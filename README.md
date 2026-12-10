@@ -51,7 +51,7 @@ The project follows a software-heavy development approach, with a physical robot
 
 ## Team Structure
 
-The project is being developed by a five-member engineering team.
+The project is being developed by a six-member engineering team.
 
 | Member | Responsibility |
 | --- | --- |
@@ -60,6 +60,7 @@ The project is being developed by a five-member engineering team.
 | Member 3 | Obstacle Intelligence and Navigation Algorithms |
 | Member 4 | Hardware and Embedded Systems |
 | Member 5 | Dashboard, Testing and Documentation |
+| Member 6 | Responsibility to be confirmed |
 
 ## Hardware Verification Disclaimer
 
